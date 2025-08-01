@@ -1,0 +1,46 @@
+{
+  "properties": [
+    {
+      "id": "1",
+      "name": "Plot",
+      "type": "Plot",
+      "location": "Pune",
+      "price": 250000,
+      "description": "A large plot of land available for development.",
+      "image": "https://via.placeholder.com/300x200",
+      "lat": 18.5204,
+      "lng": 73.8567
+    },
+    {
+      "id": "2",
+      "name": "Shed",
+      "type": "Shed",
+      "location": "Bangalore",
+      "price": 76000,
+      "description": "An inclusive shed in a prime location.",
+      "image": "https://via.placeholder.com/300x200",
+      "lat": 12.9716,
+      "lng": 77.5946
+    },
+    {
+      "id": "c42d",
+      "name": "Punawala Jwellery store ",
+      "type": "Retail Store",
+      "price": 500000,
+      "location": "Andheri ,Mumbai",
+      "description": "near andheri metro station area 1000sq.ft",
+      "image": "https://via.placeholder.com/300x200",
+      "lat": 18.5204,
+      "lng": 73.8567
+    },
+    {
+      "id": "eb04",
+      "name": "Daruwala complex ",
+      "type": "Retail Store",
+      "price": 50000,
+      "location": "Andheri west ,Mumbai",
+      "description": "Puspalakshmi wines shop andheri west ",
+      "image": "https://via.placeholder.com/300x200"
+    }
+  ]
+}
